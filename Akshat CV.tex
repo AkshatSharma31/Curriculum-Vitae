@@ -1,0 +1,117 @@
+\documentclass[10.5pt]{article}
+
+% Set the default font
+\usepackage{tgpagella}
+\usepackage{mhchem}
+\usepackage[inline]{enumitem}
+\makeatletter
+\usepackage[utf8]{inputenc} % For input encoding
+\usepackage[a4paper, margin=0.65in]{geometry}
+\usepackage[a4paper, left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
+\usepackage{titlesec}
+\titlespacing{\section}{0pt}{12pt plus 2pt minus 2pt}{8pt plus 2pt minus 2pt}
+\titlespacing{\subsection}{0pt}{10pt plus 2pt minus 2pt}{6pt plus 2pt minus 2pt}
+
+\usepackage{hyperref}
+\hypersetup{
+colorlinks=true,
+linkcolor=black,
+urlcolor=black,
+}
+
+\titleformat{\section}{\fontfamily{phv}\large\bfseries}{}{1em}{}[\titlerule] % Section title format
+
+% empty the headers, footers, pagenumbers…
+\pagestyle{empty}
+\newcommand{\inlineitem}[1][]{%
+\ifnum\enit@type=\tw@
+{\descriptionlabel{#1}}
+\hspace{\labelsep}%
+\else
+\ifnum\enit@type=\z@
+\refstepcounter{\@listctr}\fi
+\quad\@itemlabel\hspace{\labelsep}%
+\fi}
+\makeatother
+\parindent=0pt
+
+\begin{document}
+\begin{center}
+\fontfamily{phv} \Huge{\textbf{Akshat Sharma}}
+\end{center}
+\href{mailto:as23ms078@iiserkol.ac.in}{Email: as23ms078@iiserkol.ac.in}
+\hfill
+\href{https://www.linkedin.com/in/akshat-sharma31}{Linkedin: akshat-sharma31}
+\hfill
+\href{https://github.com/AkshatSharma31}{GitHub: AkshatSharma31}\hfill\\
+\href{https://orcid.org/0009-0000-8474-5816}{ORCID: orcid.org/0009-0000-8474-5816}
+\section{Objective}
+Undergraduate researcher specializing in inorganic/materials chemistry and theoretical chemistry with hands-on expertise in solvothermal synthesis, crystal structure refinement (Olex2), DFT studies (ORCA), and topological analysis (Multiwfn). Focused on the design and structural characterization of novel catalytic materials for sustainable energy and \ce{CO2} reduction. Additionally dedicated to the theoretical analysis of molecular behavior and complexity.
+\section{Education}
+\begin{itemize}
+\itemsep=-0em % optional: reduces space between items
+
+\item \textbf{BS-MS Dual Degree:} Indian Institute of Science Education and Research Kolkata \hfill 2023--2028
+
+\item \textbf{Class XII (CBSE):} Baluni Public School, Dehradun \hfill 88.8\% (2023)
+
+\item \textbf{Class X (CBSE):} Baluni Public School, Dehradun \hfill 88.8\% (2021)
+
+\end{itemize}
+
+
+\section{National Level Exams Qualified}
+\begin{itemize}
+\item Joint Entrance Examination (Advanced) \quad
+$\bullet$ Joint Entrance Examination (Mains) \quad
+$\bullet$ IISER Aptitude Test (IAT)
+\end{itemize}
+
+\section{Awards and Honors}
+\begin{itemize}
+\itemsep=-0em
+\item \textbf{Reliance Foundation Scholarship}\\
+Selected among the top 5,000 students across India for academic excellence.
+\end{itemize}
+
+\section{Experience}
+\noindent
+\textbf{Undergraduate Researcher \hfill \textit{Dec 2023 -- Present}}\\\textbf {Supervisor: Dr. Soumyajit Roy, IISER Kolkata}
+
+\begin{itemize}
+\itemsep=-0em
+\item Synthesized the giant polyoxometalate cluster \ce{\{Mo132\}} keplerates and \ce{\{Mo154\}} giant blue ring using self-assembly in aqueous medium and confirmed the formation using powder X-ray diffraction, UV-vis spectroscopy, and Raman spectroscopy.
+\item Conducted a detailed study of the polymorphism and solid-state phase transitions of acetaminophen (paracetamol).
+\item Synthesized metastable Paracetamol Form II (orthorhombic) and characterized the phase transformation using Single Crystal XRD.
+\item Synthesized soft-oxometalates for \ce{CO2} reduction and water oxidation catalysis.
+\item Analyzed crystal formation as a function of the crystallization medium and temperature by systematically varying ibuprofen concentration, DMSO content, and thermal conditions.
+\item Trained in advanced crystallographic refinement protocols (Müller lineage standards).
+\end{itemize}
+\textbf{Research Intern\hfill \textit{May 2025 -- July 2025}}\\\textbf {Supervisor: Dr. C.M. Nagaraja, IIT Ropar} 
+\begin{itemize}
+\item Gained foundational knowledge of Metal–Organic Frameworks (MOFs) and Covalent Organic Frameworks (COFs) through an extensive review of the scientific literature.
+\item Synthesized sterically demanding N-heterocyclic carbene (NHC) ligands and their organometallic complexes, confirming structural integrity via \ce{^1H} NMR spectroscopy.
+\end{itemize}
+\section{Publications \& Preprints}
+\begin{itemize}
+    \item A. Sharma \textit{"Quantum assembly theory defines molecular complexity from electron density."} \textbf{ChemRxiv} (2026) \href{https://doi.org/10.26434/chemrxiv.15000864/v2}{[Link]}
+\end{itemize}
+\section{Skills}
+\begin{itemize}
+\itemsep=-0em
+\item\textbf{Crystallography:} Structure solution and refinement (Olex2). Data reduction and unit cell determination using CrysAlisPro; packing analysis with Mercury.
+\item\textbf{Spectroscopy:} Operation and analysis of UV-Vis, FT-IR, and Raman spectroscopy. Data analysis of Powder XRD (Phase identification) and Single Crystal XRD.
+\item\textbf{Computational Chemistry:} DFT geometry optimization and thermodynamic analysis (Enthalpy, Gibbs Free Energy) using ORCA. Topological Analysis using Multiwfn. Input generation (Avogadro) and data plotting (Origin).
+\item\textbf{Synthesis:} Organic ligand precursors (Imidazolium salts), Solvothermal synthesis (POMs).
+\item\textbf{Programming and Tools:} Python, C, LaTeX, Linux.
+\end{itemize}
+\section{Relevant Courses}
+\begin{itemize}
+\itemsep=-0em
+\item\textbf{Inorganic and Materials:} Coordination Chemistry, Molecular Symmetry and Character Tables, Main Group Elements.
+\item\textbf{Physical and Analytical:} Phase Thermodynamics, Quantum Chemistry, Fundamentals of Spectroscopy \newline (IR/Raman/Electronic), Instrumentation.
+\item\textbf{Mathematics and CS:} Linear Algebra, Data Structures and Algorithms (DSA).
+\end{itemize}
+\end{document}
+
+I have to add things like preprint/publication section and the Multiwfn in skills but keep all in one page only
