@@ -1,117 +1,205 @@
-\documentclass[10.5pt]{article}
+\documentclass[10pt]{article}
 
-% Set the default font
-\usepackage{tgpagella}
-\usepackage{mhchem}
-\usepackage[inline]{enumitem}
-\makeatletter
-\usepackage[utf8]{inputenc} % For input encoding
-\usepackage[a4paper, margin=0.65in]{geometry}
-\usepackage[a4paper, left=2cm, right=2cm, top=2cm, bottom=2cm]{geometry}
-\usepackage{titlesec}
-\titlespacing{\section}{0pt}{12pt plus 2pt minus 2pt}{8pt plus 2pt minus 2pt}
-\titlespacing{\subsection}{0pt}{10pt plus 2pt minus 2pt}{6pt plus 2pt minus 2pt}
+%====================================================
+% Packages
+%====================================================
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}
+\usepackage{microtype}
 
-\usepackage{hyperref}
-\hypersetup{
-colorlinks=true,
-linkcolor=black,
-urlcolor=black,
-}
+\usepackage[
+a4paper,
+left=1.6cm,
+right=1.6cm,
+top=1.6cm,
+bottom=1.6cm
+]{geometry}
 
-\titleformat{\section}{\fontfamily{phv}\large\bfseries}{}{1em}{}[\titlerule] % Section title format
-
-% empty the headers, footers, pagenumbers…
 \pagestyle{empty}
-\newcommand{\inlineitem}[1][]{%
-\ifnum\enit@type=\tw@
-{\descriptionlabel{#1}}
-\hspace{\labelsep}%
-\else
-\ifnum\enit@type=\z@
-\refstepcounter{\@listctr}\fi
-\quad\@itemlabel\hspace{\labelsep}%
-\fi}
-\makeatother
-\parindent=0pt
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
 
+\usepackage[version=4]{mhchem}
+\usepackage{amsmath}
+\setlength{\parskip}{2pt}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+
+%====================================================
+% Sections
+%====================================================
+\titleformat{\section}
+{\fontfamily{phv}\large\bfseries}
+{}{0pt}{}
+[\titlerule]
+
+\titlespacing{\section}{0pt}{6pt}{2pt}
+
+%====================================================
 \begin{document}
+
+%====================================================
+% Header
+%====================================================
+
 \begin{center}
-\fontfamily{phv} \Huge{\textbf{Akshat Sharma}}
+
+{\fontfamily{phv}\Huge\bfseries Akshat Sharma}
+
+\vspace{0.2cm}
+
+BS--MS Candidate, Department of Chemical Sciences\\
+Indian Institute of Science Education and Research Kolkata
+
+\vspace{0.3cm}
+
+\href{mailto:as23ms078@iiserkol.ac.in}{as23ms078@iiserkol.ac.in}
+$\;\vert\;$
+\href{https://akshatsharma31.github.io}{Website}
+$\;\vert\;$
+\href{https://scholar.google.com/citations?user=D2c7uYUAAAAJ}{Google Scholar}
+$\;\vert\;$
+\href{https://orcid.org/0009-0000-8474-5816}{ORCID}
+$\;\vert\;$
+\href{https://www.linkedin.com/in/akshat-sharma31}{LinkedIn}
+$\;\vert\;$
+\href{https://github.com/AkshatSharma31}{GitHub}
+
 \end{center}
-\href{mailto:as23ms078@iiserkol.ac.in}{Email: as23ms078@iiserkol.ac.in}
+%====================================================
+\section{Research Profile}
+
+I am a chemist working on polyoxometalate and soft-oxometalate self-assembly, alongside two independent theoretical contributions: an electron-density-topology-based molecular complexity descriptor (the Quantum Assembly Index), and alongside ongoing independent work on generalized statistical complexity and variational principles for organization. My long-term goal is to develop universal theoretical frameworks for organization, self-assembly, and information processing in physical and living matter.
+
+%====================================================
+\section{Research Interests}
+
+Polyoxometalate, softoxometalates, Statistical mechanics, Complex systems, Molecular self-assembly, Information theory, Origin of life, Artificial life, Active Matter, Chemical Physics, Quantum chemistry
+
+%====================================================
+\section{Research Experience}
+
+\textbf{Undergraduate Researcher}
 \hfill
-\href{https://www.linkedin.com/in/akshat-sharma31}{Linkedin: akshat-sharma31}
+\textit{Dec 2023-Present}
+
+Department of Chemical Sciences, IISER Kolkata
+
+Supervisor: \textbf{Prof. Soumyajit Roy}
+
+\begin{itemize}
+\item Investigated polyoxometalates, soft oxometalates, and crystallization phenomena.
+\item Synthesized \ce{Mo132} Keplerates and \ce{Mo154} rings; characterized using PXRD, UV--Vis, Raman.
+\item Studied polymorphism in pharmaceutical systems using PXRD and thermal phase analysis.
+\item Performed DFT and electron-density analysis for molecular structure and bonding.
+\end{itemize}
+
+\textbf{Research Intern}
 \hfill
-\href{https://github.com/AkshatSharma31}{GitHub: AkshatSharma31}\hfill\\
-\href{https://orcid.org/0009-0000-8474-5816}{ORCID: orcid.org/0009-0000-8474-5816}
-\section{Objective}
-Undergraduate researcher specializing in inorganic/materials chemistry and theoretical chemistry with hands-on expertise in solvothermal synthesis, crystal structure refinement (Olex2), DFT studies (ORCA), and topological analysis (Multiwfn). Focused on the design and structural characterization of novel catalytic materials for sustainable energy and \ce{CO2} reduction. Additionally dedicated to the theoretical analysis of molecular behavior and complexity.
-\section{Education}
-\begin{itemize}
-\itemsep=-0em % optional: reduces space between items
+\textit{May 2025-Jul 2025}
 
-\item \textbf{BS-MS Dual Degree:} Indian Institute of Science Education and Research Kolkata \hfill 2023--2028
+Department of Chemistry, IIT Ropar
 
-\item \textbf{Class XII (CBSE):} Baluni Public School, Dehradun \hfill 88.8\% (2023)
-
-\item \textbf{Class X (CBSE):} Baluni Public School, Dehradun \hfill 88.8\% (2021)
-
-\end{itemize}
-
-
-\section{National Level Exams Qualified}
-\begin{itemize}
-\item Joint Entrance Examination (Advanced) \quad
-$\bullet$ Joint Entrance Examination (Mains) \quad
-$\bullet$ IISER Aptitude Test (IAT)
-\end{itemize}
-
-\section{Awards and Honors}
-\begin{itemize}
-\itemsep=-0em
-\item \textbf{Reliance Foundation Scholarship}\\
-Selected among the top 5,000 students across India for academic excellence.
-\end{itemize}
-
-\section{Experience}
-\noindent
-\textbf{Undergraduate Researcher \hfill \textit{Dec 2023 -- Present}}\\\textbf {Supervisor: Dr. Soumyajit Roy, IISER Kolkata}
+Supervisor: \textbf{Prof. C. M. Nagaraja}
 
 \begin{itemize}
-\itemsep=-0em
-\item Synthesized the giant polyoxometalate cluster \ce{\{Mo132\}} keplerates and \ce{\{Mo154\}} giant blue ring using self-assembly in aqueous medium and confirmed the formation using powder X-ray diffraction, UV-vis spectroscopy, and Raman spectroscopy.
-\item Conducted a detailed study of the polymorphism and solid-state phase transitions of acetaminophen (paracetamol).
-\item Synthesized metastable Paracetamol Form II (orthorhombic) and characterized the phase transformation using Single Crystal XRD.
-\item Synthesized soft-oxometalates for \ce{CO2} reduction and water oxidation catalysis.
-\item Analyzed crystal formation as a function of the crystallization medium and temperature by systematically varying ibuprofen concentration, DMSO content, and thermal conditions.
-\item Trained in advanced crystallographic refinement protocols (Müller lineage standards).
+\item Synthesized NHC ligands and porous organic polymer precursors for carbon capture.
+\item Conducted air-sensitive synthesis and reaction monitoring under inert conditions.
+\item Characterized intermediates using NMR spectroscopy.
 \end{itemize}
-\textbf{Research Intern\hfill \textit{May 2025 -- July 2025}}\\\textbf {Supervisor: Dr. C.M. Nagaraja, IIT Ropar} 
+
+%====================================================
+\section{Independent Research}
+
+\textbf{Electronic Structure and Bonding of Zintl Clusters}
+\hfill
+\textit{Jan 2026}
+
+Independent DFT study of electronic structure in Zintl clusters.
+
 \begin{itemize}
-\item Gained foundational knowledge of Metal–Organic Frameworks (MOFs) and Covalent Organic Frameworks (COFs) through an extensive review of the scientific literature.
-\item Synthesized sterically demanding N-heterocyclic carbene (NHC) ligands and their organometallic complexes, confirming structural integrity via \ce{^1H} NMR spectroscopy.
+\item Geometry optimization and electronic structure calculations (ORCA 6.0).
+\item Analysis of bonding in homoatomic and heteroatomic clusters.
+\item Shared independently with Prof. Thomas Fässler (TUM), whose group works on Zintl cluster chemistry; received a positive response.
 \end{itemize}
+
+\textbf{Quantum Assembly Index}
+\hfill
+\textit{Mar 2026-May 2026}
+
+Information-theoretic framework for molecular complexity using electron density.
+
+\begin{itemize}
+\item Introduced Quantum Assembly Index ($A_\rho$).
+\item Benchmarked against traditional molecular complexity measures.
+\item ChemRxiv preprint.
+\end{itemize}
+
+\textbf{Universal Core-Halo Organization of Statistical Complexity}
+\hfill
+\textit{Jun 2026-Present}
+
+Variational framework for statistical complexity in probability distributions.
+
+\begin{itemize}
+\item Derived universal core–halo optimal distribution.
+\item Demonstrated substrate-independent structure of complexity.
+\item Extended toward information geometry applications.
+\end{itemize}
+
+%====================================================
 \section{Publications \& Preprints}
-\begin{itemize}
-    \item A. Sharma \textit{"Quantum assembly theory defines molecular complexity from electron density."} \textbf{ChemRxiv} (2026) \href{https://doi.org/10.26434/chemrxiv.15000864/v2}{[Link]}
-\end{itemize}
-\section{Skills}
-\begin{itemize}
-\itemsep=-0em
-\item\textbf{Crystallography:} Structure solution and refinement (Olex2). Data reduction and unit cell determination using CrysAlisPro; packing analysis with Mercury.
-\item\textbf{Spectroscopy:} Operation and analysis of UV-Vis, FT-IR, and Raman spectroscopy. Data analysis of Powder XRD (Phase identification) and Single Crystal XRD.
-\item\textbf{Computational Chemistry:} DFT geometry optimization and thermodynamic analysis (Enthalpy, Gibbs Free Energy) using ORCA. Topological Analysis using Multiwfn. Input generation (Avogadro) and data plotting (Origin).
-\item\textbf{Synthesis:} Organic ligand precursors (Imidazolium salts), Solvothermal synthesis (POMs).
-\item\textbf{Programming and Tools:} Python, C, LaTeX, Linux.
-\end{itemize}
-\section{Relevant Courses}
-\begin{itemize}
-\itemsep=-0em
-\item\textbf{Inorganic and Materials:} Coordination Chemistry, Molecular Symmetry and Character Tables, Main Group Elements.
-\item\textbf{Physical and Analytical:} Phase Thermodynamics, Quantum Chemistry, Fundamentals of Spectroscopy \newline (IR/Raman/Electronic), Instrumentation.
-\item\textbf{Mathematics and CS:} Linear Algebra, Data Structures and Algorithms (DSA).
-\end{itemize}
-\end{document}
 
-I have to add things like preprint/publication section and the Multiwfn in skills but keep all in one page only
+\textbf{Akshat Sharma.} Quantum Assembly Theory Defines Molecular Complexity from Electron Density Topology. \\
+ChemRxiv (2026). DOI: \href{https://doi.org/10.26434/chemrxiv.15000864/v3}{10.26434/chemrxiv.15000864/v3}
+
+\vspace{2pt}
+
+\textbf{Akshat Sharma.} A Unified Discrete and Continuous Theory of Core--Halo Complexity Maximizers. \\
+Manuscript in preparation
+
+%====================================================
+\section{Technical Skills}
+
+\textbf{Experimental:}
+POM synthesis (\{\ce{Mo132}\}, \{\ce{Mo154}\}), Photocatalysis, NHC ligands, POP precursors; UV-Vis, FT-IR, Raman, PXRD, SCXRD, NMR.
+
+\textbf{Computational:}
+DFT (ORCA), Multiwfn, Avogadro, geometry optimization, frequency analysis, electron-density topology.
+
+\textbf{Software:}
+Olex2, CrysAlisPro, Mercury, Origin, Excel, \LaTeX.
+
+\textbf{Programming:}
+Python, C, Linux.
+
+\textbf{Mathematics:}
+Linear Algebra, Real Analysis, Probability, Statistics, Group Theory, Graph Theory, Information theory.
+%====================================================
+\section{Awards \& Recognition}
+
+\textbf{Reliance Foundation Undergraduate Scholarship}
+\hfill\textit{2024}
+
+Selected among the top 5,000 undergraduate students in India.
+
+%====================================================
+\section{Leadership \& Service}
+
+\textbf{Office Bearer, Tennis Club}
+\hfill\textit{2024-2025}
+
+Indian Institute of Science Education and Research Kolkata.
+
+%====================================================
+\section{Education}
+
+\textbf{Indian Institute of Science Education and Research Kolkata}
+\hfill\textit{2023-Present}
+ 
+BS-MS Dual Degree Programme with major in Chemical Sciences and minor in Computational and Data Sciences.
+
+Expected Graduation: 2028
+
+\end{document}
