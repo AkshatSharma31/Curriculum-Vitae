@@ -7,8 +7,8 @@
 ### 📥 Access the Document
 Click below to view or download the most recent version of my CV:
 
-* **[View CV (PDF)](./Akshat%20CV.pdf)** - *Opens directly in GitHub's PDF viewer.*
-* **[Download CV](https://raw.githubusercontent.com/AkshatSharma31/Curriculum-Vitae/main/Akshat%20CV.pdf)** - *Direct download link.*
+* **[View CV (PDF)](./Akshat_%20CV.pdf)** - *Opens directly in GitHub's PDF viewer.*
+* **[Download CV](https://raw.githubusercontent.com/AkshatSharma31/Curriculum-Vitae/main/Akshat_%20CV.pdf)** - *Direct download link.*
 
 ---
 
